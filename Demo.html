@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bookbazar | Online Book Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    background:#1e272e;
+    color:#fff;
+    padding:15px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+nav .container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Hero */
+#hero{
+    background:linear-gradient(to right,#2c3e50,#34495e);
+    color:#fff;
+    padding:80px 20px;
+    text-align:center;
+}
+#hero h1{
+    font-size:2.5rem;
+}
+#hero p{
+    margin:15px 0;
+}
+#hero button{
+    background:#25D366;
+    color:#fff;
+    padding:12px 25px;
+    border:none;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Sections */
+section{
+    padding:60px 20px;
+}
+.container{
+    width:90%;
+    margin:auto;
+}
+h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* Books */
+.books{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+.book-card{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    padding:15px;
+    text-align:center;
+    transition:0.3s;
+}
+.book-card:hover{
+    transform:translateY(-5px);
+}
+.book-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:8px;
+}
+.book-card h3{
+    margin:15px 0 5px;
+}
+.price{
+    color:#e74c3c;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+.book-card button{
+    background:#3498db;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* How to order */
+.steps{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+.step{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    width:220px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* Contact */
+#contact button{
+    background:#25D366;
+    color:#fff;
+    padding:15px 30px;
+    border:none;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#1e272e;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile */
+@media(max-width:600px){
+    #hero h1{font-size:2rem;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="container">
+        <h2>Bookbazar</h2>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#order">Order</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+    <h1>Your Trusted Online Book Shop</h1>
+    <p>Original books • Best prices • Delivery all over Bangladesh</p>
+    <button onclick="openWhatsApp('General Inquiry')">Order on WhatsApp</button>
+</section>
+
+<!-- Books -->
+<section id="books">
+    <h2>Popular Books</h2>
+    <div class="container books">
+
+        <div class="book-card">
+            <img src="book1.jpg">
+            <h3>The Power of Salah</h3>
+            <p class="price">৳500</p>
+            <button onclick="openWhatsApp('The Power of Salah')">Order Now</button>
+        </div>
+
+        <div class="book-card">
+            <img src="book2.jpg">
+            <h3>Atomic Habits</h3>
+            <p class="price">৳450</p>
+            <button onclick="openWhatsApp('Atomic Habits')">Order Now</button>
+        </div>
+
+        <div class="book-card">
+            <img src="book3.jpg">
+            <h3>Rich Dad Poor Dad</h3>
+            <p class="price">৳480</p>
+            <button onclick="openWhatsApp('Rich Dad Poor Dad')">Order Now</button>
+        </div>
+
+        <div class="book-card">
+            <img src="book4.jpg">
+            <h3>Kids Moral Stories</h3>
+            <p class="price">৳350</p>
+            <button onclick="openWhatsApp('Kids Moral Stories')">Order Now</button>
+        </div>
+
+        <div class="book-card">
+            <img src="book5.jpg">
+            <h3>Academic Guide 2025</h3>
+            <p class="price">৳600</p>
+            <button onclick="openWhatsApp('Academic Guide 2025')">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- How to order -->
+<section id="order">
+    <h2>How to Order</h2>
+    <div class="container steps">
+        <div class="step">📚 Choose Book</div>
+        <div class="step">💬 WhatsApp Us</div>
+        <div class="step">🚚 Home Delivery</div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" style="text-align:center;">
+    <h2>Contact Us</h2>
+    <button onclick="openWhatsApp('Hello Bookbazar')">Chat on WhatsApp</button>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2025 Bookbazar • All Rights Reserved
+</footer>
+
+<script>
+function openWhatsApp(book){
+    const phone = "8801XXXXXXXXX"; // replace with your number
+    const text = `Hello Bookbazar, I want to order: ${book}`;
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`,'_blank');
+}
+</script>
+
+</body>
+</html>
